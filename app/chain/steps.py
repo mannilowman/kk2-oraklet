@@ -57,7 +57,6 @@ class LLMRunner(Runnable[PromptBuilderOutput, LLMRunnerOutput]):
             cls._pipeline = pipeline(
                 "text-generation",
                 model=MODEL_NAME,
-                device_map="cpu"
             )
         return cls._pipeline
 
